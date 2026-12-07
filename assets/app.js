@@ -10,11 +10,11 @@ const DATA = {
     meta: { lang: "EN" },
     nav: { about: "About", experience: "Experience", skills: "Skills", certs: "Certs", tools: "Tools", contact: "Contact" },
     hero: {
-      status: "IT & Security Consultant @ Thaumazon",
+      status: "IT & Security Architect @ Thaumazon",
       l1: "Francesco",
       l2: "Di Rienzo",
       roles: [
-        "IT & Security Consultant",
+        "IT & Security Architect",
         "Fortinet NSE 4 certified",
         "Network & Security Engineer",
         "OSCP candidate // ethical hacking"
@@ -34,7 +34,7 @@ const DATA = {
       eyebrow: "// whoami",
       title: "Securing infrastructure, end to end.",
       lead: "From the physical layer to the application edge — I design, harden and operate networks that have to stay up.",
-      p1: "I'm an <strong>IT & Security Consultant at Thaumazon</strong>, a Fortinet-focused consultancy, where I design and deliver firewall migrations, high-availability clusters, centralised log management and secure remote access for public-sector and enterprise customers.",
+      p1: "I'm an <strong>IT & Security Architect at Thaumazon</strong>, a Fortinet-focused consultancy, where I design and deliver firewall migrations, high-availability clusters, centralised log management and secure remote access for public-sector and enterprise customers.",
       p2: "Before that I engineered the network of the <strong>Italian Ministry of Enterprises (MIMIT)</strong>, running the physical and logical infrastructure spread across its nationwide sites and data-center hubs, and earlier I worked at the <strong>Network Operations Command (COR) of the Italian Ministry of Defense</strong>, on the Fortinet Security Fabric, Arbor Anti-DDoS systems and Linux infrastructure.",
       p3: "I'm <strong>Fortinet NSE 4</strong> certified and finalizing the <strong>NSE 6 on FortiNAC</strong>, while working towards the <strong>OSCP</strong> and the VCP. Everything on the offensive side is <strong>self-taught</strong> — penetration testing, vulnerability assessment and threat hunting — and I keep it sharp doing bug bounty on <strong>Bugcrowd</strong>.",
       focus: ["Fortinet Architecture", "Network Engineering", "Offensive Security", "Automation"],
@@ -42,7 +42,7 @@ const DATA = {
         title: "francesco@infra: ~",
         host: "fdr-node",
         loc: "Rome — Minturno, IT",
-        role: "IT & Security Consultant",
+        role: "IT & Security Architect",
         focusLabel: "focus",
         focusVal: "Fortinet / OSCP",
         statusLabel: "status",
@@ -56,18 +56,18 @@ const DATA = {
       items: [
         {
           period: "Jun 2026 — Present", now: "NOW",
-          role: "IT & Security Consultant",
+          role: "IT & Security Architect",
           org: "Thaumazon — Fortinet consulting",
-          company: "Network security design & delivery",
+          company: "Network security & infrastructure, design & delivery",
           bullets: [
-            "Firewall design & migration: replaced a FortiGate 100E with a two-node FortiGate 120G cluster in Active-Passive HA (FGCP with session pickup) for ANVUR.",
-            "Log management & SOCaaS: delivered an on-premise FortiAnalyzer 150G for centralised logging, reporting and alerting, with segregated inbound/outbound log traffic and readiness for SOC-as-a-Service integration.",
-            "Architecture & policy: rebuilt and optimised configurations via FortiConverter — segmentation across dozens of VLANs and trunking for SD-WAN uplinks.",
-            "VPN & secure access: hardened site-to-site IPsec (IKEv2) and SSL-VPN with multi-factor authentication (FortiToken), enforcing TLS 1.2 as the crypto floor.",
-            "Security assessment & hardening: cleaned up unused policies and objects, used Security Rating as a project KPI, and applied administrative hardening best practices.",
-            "Built an automated vulnerability-assessment pipeline for client estates (asset discovery, diffing and scanning with subfinder/httpx/naabu/nuclei, Telegram alerting)."
+            "Owned end to end the perimeter security refresh of a public-sector customer: firewall migration to a FortiGate cluster in Active-Passive HA (FGCP), on-premise FortiAnalyzer for centralised logging and SOC-as-a-Service readiness, VLAN segmentation, SD-WAN uplinks, site-to-site IPsec (IKEv2) and SSL-VPN with multi-factor authentication, policy cleanup and hardening tracked through Security Rating.",
+            "Deployed and operated FortiNAC for network access control on multiple customers, and FortiWeb for web application protection, integrating authentication and identity services (SAML, OAuth, LDAP) across the Fortinet suite.",
+            "Deployed Vaultwarden as the self-hosted vault for company credentials.",
+            "Built an automated vulnerability-assessment pipeline monitoring customers' external attack surface (asset discovery, diffing, scanning and alerting).",
+            "Managed the Fortinet estates of several other public-sector and enterprise customers: design, delivery and troubleshooting across the Fortinet suite.",
+            "Migrated internal services to containers: Zabbix monitoring from a standalone server to Docker Compose, and threat-intelligence, incident-response, password-vault and e-learning platforms (the last two configured by me) from standalone servers and Docker to Kubernetes, fixing several broken in-house applications along the way."
           ],
-          tags: ["FortiGate 120G", "FortiAnalyzer", "FortiConverter", "FGCP HA", "IPsec IKEv2", "SSL-VPN", "FortiToken", "SD-WAN", "Security Rating"]
+          tags: ["FortiGate", "FortiAnalyzer", "FortiNAC", "FortiWeb", "FGCP HA", "IPsec IKEv2", "SSL-VPN", "SD-WAN", "SAML / OAuth / LDAP", "Zabbix", "Docker", "Kubernetes", "Vaultwarden"]
         },
         {
           period: "Mar 2025 — Jun 2026",
@@ -90,7 +90,8 @@ const DATA = {
           bullets: [
             "Provided security consulting, network troubleshooting and incident response.",
             "Engineered objects, rules and policies for the Fortinet Security Fabric and Arbor Anti-DDoS systems.",
-            "Configured and maintained Mellanox switches and Cisco routing & switching infrastructure."
+            "Configured and maintained Mellanox switches and Cisco routing & switching infrastructure.",
+            "Kept carrying out all the Linux system administration work of the previous year."
           ],
           tags: ["Cisco IOS XE/XR", "Arbor Netscout", "Fortinet Fabric", "Mellanox", "Anti-DDoS"]
         },
@@ -100,6 +101,7 @@ const DATA = {
           org: "Network Operations Command (COR) — Italian Ministry of Defense",
           company: "for FATA Informatica · IT Security Company",
           bullets: [
+            "Maintenance, troubleshooting and development of all the branch's Linux applications, running as VMs on Nutanix.",
             "Configured and maintained network applications; monitoring via Sentinet3 (Nagios-based).",
             "Architected branch DNS infrastructure (Bind9 + DNSMasq + Nginx reverse proxy).",
             "Automated workflows via scripting; contributed to a global BGP alert system for emergency response."
@@ -127,11 +129,11 @@ const DATA = {
       groups: [
         { h: "Languages", items: ["Python", "Bash (awk, sed)", "C++", "PHP", "TypeScript", "JavaScript"] },
         { h: "Frameworks", items: ["Flask", "NumPy", "Pandas", "TensorFlow", "React", "Node.js", "Qt"] },
-        { h: "Fortinet", items: ["FortiGate", "FortiAnalyzer", "FortiManager", "FortiConverter", "FortiNAC", "FortiToken", "FGCP HA", "SD-WAN", "Security Fabric", "Security Rating"] },
-        { h: "Network & Security", items: ["F5 BIG-IP", "SonicWall", "Alcatel", "Arbor Netscout", "Metasploit", "BurpSuite", "Wireshark", "Nmap", "Maltego", "Nuclei"] },
+        { h: "Fortinet", items: ["FortiGate", "FortiAnalyzer", "FortiManager", "FortiNAC", "FortiWeb", "FortiConverter", "FortiToken", "FGCP HA", "SD-WAN", "Security Fabric", "Security Rating"] },
+        { h: "Network & Security", items: ["F5 BIG-IP", "SonicWall", "Alcatel", "Arbor Netscout", "Metasploit", "BurpSuite", "Wireshark", "Nmap", "Maltego"] },
         { h: "Operating Systems", items: ["Cisco IOS / XE / XR", "FortiOS", "ArbOS", "Debian / Ubuntu", "RHEL / CentOS", "Arch", "Kali", "Windows Server"] },
-        { h: "Infrastructure", items: ["Nginx", "Apache", "Splunk", "Grafana", "Nagios", "Bind9", "Nutanix", "VMware ESXi", "GNS3", "Lantime NTP"] },
-        { h: "Protocols", items: ["IPsec / IKEv2", "BGP", "MPLS", "OSPF", "DNS", "SNMP", "SSH (SSL/TLS)", "HTTP/S", "TACACS", "RADIUS", "LDAP"] },
+        { h: "Infrastructure", items: ["Nginx", "Apache", "Splunk", "Grafana", "Nagios", "Bind9", "Proxmox", "Nutanix", "VMware ESXi", "Docker", "Kubernetes", "GNS3", "Lantime NTP"] },
+        { h: "Protocols", items: ["IPsec / IKEv2", "SSL-VPN", "BGP", "MPLS", "OSPF", "DNS", "SNMP", "SSH (SSL/TLS)", "HTTP/S", "TACACS", "RADIUS", "LDAP", "SAML", "OAuth"] },
         { h: "Databases", items: ["Oracle", "MS SQL Server", "MySQL", "PostgreSQL", "InfluxDB"] },
         { h: "Dev Tools", items: ["Git", "GitLab", "Ansible", "Vim", "VS Code", "PyCharm"] }
       ]
@@ -141,8 +143,9 @@ const DATA = {
       title: "Certifications",
       lead: "One in hand, the rest in progress — sharpening the offensive and infrastructure edge.",
       items: [
-        { abbr: "NSE 4", name: "Network Security Professional", full: "Fortinet · achieved 2026", status: "Certified", state: "done", pct: 100 },
+        { abbr: "NSE 4", name: "FortiGate 7.6 Administrator", full: "Fortinet · achieved 2026", status: "Certified", state: "done", pct: 100 },
         { abbr: "NSE 6", name: "Network Security Specialist", full: "Fortinet · FortiNAC track", status: "Finalizing", state: "final", pct: 85 },
+        { abbr: "NSE 7", name: "Network Security Architect", full: "Fortinet · FortiSASE track", status: "In preparation", state: "prep", pct: 30 },
         { abbr: "OSCP", name: "Offensive Security Certified Professional", full: "PEN-200 · Offensive Security", status: "In preparation", state: "prep", pct: 50 },
         { abbr: "VCP", name: "VMware Certified Professional", full: "VMware · Data Center Virtualization", status: "In preparation", state: "prep", pct: 35 }
       ]
@@ -182,11 +185,11 @@ const DATA = {
     meta: { lang: "IT" },
     nav: { about: "Chi sono", experience: "Esperienza", skills: "Competenze", certs: "Certificazioni", tools: "Tool", contact: "Contatti" },
     hero: {
-      status: "IT & Security Consultant @ Thaumazon",
+      status: "IT & Security Architect @ Thaumazon",
       l1: "Francesco",
       l2: "Di Rienzo",
       roles: [
-        "IT & Security Consultant",
+        "IT & Security Architect",
         "Certificato Fortinet NSE 4",
         "Network & Security Engineer",
         "Candidato OSCP // ethical hacking"
@@ -206,7 +209,7 @@ const DATA = {
       eyebrow: "// whoami",
       title: "Sicurezza dell'infrastruttura, end to end.",
       lead: "Dal livello fisico all'edge applicativo — progetto, irrobustisco e gestisco reti che devono restare in piedi.",
-      p1: "Sono <strong>IT & Security Consultant in Thaumazon</strong>, società di consulenza specializzata Fortinet, dove progetto e realizzo migrazioni firewall, cluster in alta affidabilità, log management centralizzato e accessi remoti sicuri per clienti pubblici ed enterprise.",
+      p1: "Sono <strong>IT & Security Architect in Thaumazon</strong>, società di consulenza specializzata Fortinet, dove progetto e realizzo migrazioni firewall, cluster in alta affidabilità, log management centralizzato e accessi remoti sicuri per clienti pubblici ed enterprise.",
       p2: "Prima ho curato la rete del <strong>Ministero delle Imprese e del Made in Italy (MIMIT)</strong>, gestendo l'infrastruttura fisica e logica distribuita sui suoi siti e hub data center a livello nazionale, e ancora prima ho lavorato al <strong>Comando Operazioni in Rete (COR) del Ministero della Difesa</strong>, sul Fortinet Security Fabric, sui sistemi Arbor Anti-DDoS e sull'infrastruttura Linux.",
       p3: "Sono certificato <strong>Fortinet NSE 4</strong> e sto finalizzando la <strong>NSE 6 su FortiNAC</strong>, mentre lavoro all'<strong>OSCP</strong> e alla VCP. Tutto il lato offensivo è <strong>da autodidatta</strong> — penetration testing, vulnerability assessment e threat hunting — e lo tengo allenato facendo bug bounty su <strong>Bugcrowd</strong>.",
       focus: ["Architetture Fortinet", "Network Engineering", "Offensive Security", "Automazione"],
@@ -214,7 +217,7 @@ const DATA = {
         title: "francesco@infra: ~",
         host: "fdr-node",
         loc: "Roma — Minturno, IT",
-        role: "IT & Security Consultant",
+        role: "IT & Security Architect",
         focusLabel: "focus",
         focusVal: "Fortinet / OSCP",
         statusLabel: "stato",
@@ -228,18 +231,18 @@ const DATA = {
       items: [
         {
           period: "Giu 2026 — Presente", now: "ORA",
-          role: "IT & Security Consultant",
+          role: "IT & Security Architect",
           org: "Thaumazon — consulenza Fortinet",
-          company: "Progettazione e delivery di sicurezza di rete",
+          company: "Sicurezza di rete e infrastruttura, progettazione e delivery",
           bullets: [
-            "Migrazione e progettazione firewall: sostituzione di un FortiGate 100E con un cluster di due FortiGate 120G in alta affidabilità Active-Passive (FGCP con session pickup) nell'infrastruttura ANVUR.",
-            "Gestione log e SOCaaS: fornitura e implementazione di un FortiAnalyzer 150G on-premise per log management centralizzato, reportistica e alerting, con segregazione del traffico log in ingresso/uscita e predisposizione all'integrazione di servizi SOC as a Service.",
-            "Architettura e security policy: ripristino e ottimizzazione delle configurazioni tramite FortiConverter — segmentazione di rete su decine di VLAN e configurazione di trunk per connessioni SD-WAN.",
-            "VPN e accesso sicuro: configurazione e hardening di VPN site-to-site (IPsec, IKEv2) e VPN SSL per accessi remoti con autenticazione multifattore (FortiToken), inclusi adeguamenti crittografici (enforcing di TLS 1.2 come minimo).",
-            "Security assessment & hardening: bonifica di policy e oggetti non utilizzati, controlli basati su Security Rating come KPI di progetto e applicazione delle best practice di hardening amministrativo.",
-            "Realizzazione di una pipeline automatizzata di vulnerability assessment sul perimetro dei clienti (asset discovery, diffing e scansione con subfinder/httpx/naabu/nuclei, alerting su Telegram)."
+            "Gestione end to end, come progetto personale, del rinnovo della sicurezza perimetrale di un cliente pubblico: migrazione firewall verso un cluster FortiGate in alta affidabilità Active-Passive (FGCP), FortiAnalyzer on-premise per log management centralizzato e predisposizione al SOC as a Service, segmentazione VLAN, uplink SD-WAN, VPN site-to-site IPsec (IKEv2) e VPN SSL con autenticazione multifattore, bonifica delle policy e hardening misurato con il Security Rating.",
+            "Deploy e gestione di FortiNAC per il controllo degli accessi di rete su più clienti, e di FortiWeb per la protezione delle applicazioni web, con integrazione dei servizi di autenticazione e identità (SAML, OAuth, LDAP) nella suite Fortinet.",
+            "Deploy di Vaultwarden come vault self-hosted per le credenziali aziendali.",
+            "Realizzazione di una pipeline automatizzata di vulnerability assessment sul perimetro esterno dei clienti (asset discovery, diffing, scansione e alerting).",
+            "Gestione degli ambienti Fortinet di diversi altri clienti pubblici ed enterprise: progettazione, delivery e troubleshooting su tutta la suite Fortinet.",
+            "Migrazione di servizi interni su container: il monitoraggio Zabbix da server tradizionale a Docker Compose, e piattaforme di threat intelligence, incident response, password vault ed e-learning (le ultime due configurate da me) da server tradizionali e Docker a Kubernetes, rimettendo in funzione lungo il percorso diverse applicazioni interne che non funzionavano."
           ],
-          tags: ["FortiGate 120G", "FortiAnalyzer", "FortiConverter", "FGCP HA", "IPsec IKEv2", "VPN SSL", "FortiToken", "SD-WAN", "Security Rating"]
+          tags: ["FortiGate", "FortiAnalyzer", "FortiNAC", "FortiWeb", "FGCP HA", "IPsec IKEv2", "VPN SSL", "SD-WAN", "SAML / OAuth / LDAP", "Zabbix", "Docker", "Kubernetes", "Vaultwarden"]
         },
         {
           period: "Mar 2025 — Giu 2026",
@@ -262,7 +265,8 @@ const DATA = {
           bullets: [
             "Consulenza di sicurezza, network troubleshooting e incident response.",
             "Ingegnerizzazione di oggetti, regole e policy per il Fortinet Security Fabric e i sistemi Arbor Anti-DDoS.",
-            "Configurazione e manutenzione di switch Mellanox e infrastruttura di routing & switching Cisco."
+            "Configurazione e manutenzione di switch Mellanox e infrastruttura di routing & switching Cisco.",
+            "Prosecuzione di tutto il lavoro di amministrazione dei sistemi Linux svolto l'anno precedente."
           ],
           tags: ["Cisco IOS XE/XR", "Arbor Netscout", "Fortinet Fabric", "Mellanox", "Anti-DDoS"]
         },
@@ -272,6 +276,7 @@ const DATA = {
           org: "Comando Operazioni in Rete (COR) — Ministero della Difesa",
           company: "per FATA Informatica · IT Security Company",
           bullets: [
+            "Manutenzione, troubleshooting e sviluppo di tutti gli applicativi Linux del reparto, in esecuzione su VM Nutanix.",
             "Configurazione e manutenzione di applicazioni di rete; monitoraggio con Sentinet3 (basato su Nagios).",
             "Progettazione dell'infrastruttura DNS di filiale (Bind9 + DNSMasq + reverse proxy Nginx).",
             "Automazione dei workflow via scripting; contributo a un sistema globale di alert BGP per le emergenze."
@@ -299,11 +304,11 @@ const DATA = {
       groups: [
         { h: "Linguaggi", items: ["Python", "Bash (awk, sed)", "C++", "PHP", "TypeScript", "JavaScript"] },
         { h: "Framework", items: ["Flask", "NumPy", "Pandas", "TensorFlow", "React", "Node.js", "Qt"] },
-        { h: "Fortinet", items: ["FortiGate", "FortiAnalyzer", "FortiManager", "FortiConverter", "FortiNAC", "FortiToken", "FGCP HA", "SD-WAN", "Security Fabric", "Security Rating"] },
-        { h: "Network & Security", items: ["F5 BIG-IP", "SonicWall", "Alcatel", "Arbor Netscout", "Metasploit", "BurpSuite", "Wireshark", "Nmap", "Maltego", "Nuclei"] },
+        { h: "Fortinet", items: ["FortiGate", "FortiAnalyzer", "FortiManager", "FortiNAC", "FortiWeb", "FortiConverter", "FortiToken", "FGCP HA", "SD-WAN", "Security Fabric", "Security Rating"] },
+        { h: "Network & Security", items: ["F5 BIG-IP", "SonicWall", "Alcatel", "Arbor Netscout", "Metasploit", "BurpSuite", "Wireshark", "Nmap", "Maltego"] },
         { h: "Sistemi Operativi", items: ["Cisco IOS / XE / XR", "FortiOS", "ArbOS", "Debian / Ubuntu", "RHEL / CentOS", "Arch", "Kali", "Windows Server"] },
-        { h: "Infrastruttura", items: ["Nginx", "Apache", "Splunk", "Grafana", "Nagios", "Bind9", "Nutanix", "VMware ESXi", "GNS3", "Lantime NTP"] },
-        { h: "Protocolli", items: ["IPsec / IKEv2", "BGP", "MPLS", "OSPF", "DNS", "SNMP", "SSH (SSL/TLS)", "HTTP/S", "TACACS", "RADIUS", "LDAP"] },
+        { h: "Infrastruttura", items: ["Nginx", "Apache", "Splunk", "Grafana", "Nagios", "Bind9", "Proxmox", "Nutanix", "VMware ESXi", "Docker", "Kubernetes", "GNS3", "Lantime NTP"] },
+        { h: "Protocolli", items: ["IPsec / IKEv2", "SSL-VPN", "BGP", "MPLS", "OSPF", "DNS", "SNMP", "SSH (SSL/TLS)", "HTTP/S", "TACACS", "RADIUS", "LDAP", "SAML", "OAuth"] },
         { h: "Database", items: ["Oracle", "MS SQL Server", "MySQL", "PostgreSQL", "InfluxDB"] },
         { h: "Strumenti Dev", items: ["Git", "GitLab", "Ansible", "Vim", "VS Code", "PyCharm"] }
       ]
@@ -313,8 +318,9 @@ const DATA = {
       title: "Certificazioni",
       lead: "Una conseguita, le altre in corso — affinando il lato offensive e infrastrutturale.",
       items: [
-        { abbr: "NSE 4", name: "Network Security Professional", full: "Fortinet · conseguita nel 2026", status: "Conseguita", state: "done", pct: 100 },
+        { abbr: "NSE 4", name: "FortiGate 7.6 Administrator", full: "Fortinet · conseguita nel 2026", status: "Conseguita", state: "done", pct: 100 },
         { abbr: "NSE 6", name: "Network Security Specialist", full: "Fortinet · percorso FortiNAC", status: "In finalizzazione", state: "final", pct: 85 },
+        { abbr: "NSE 7", name: "Network Security Architect", full: "Fortinet · percorso FortiSASE", status: "In preparazione", state: "prep", pct: 30 },
         { abbr: "OSCP", name: "Offensive Security Certified Professional", full: "PEN-200 · Offensive Security", status: "In preparazione", state: "prep", pct: 50 },
         { abbr: "VCP", name: "VMware Certified Professional", full: "VMware · Data Center Virtualization", status: "In preparazione", state: "prep", pct: 35 }
       ]
